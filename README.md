@@ -22,13 +22,13 @@ The repository records design principles, repeatable checks and troubleshooting 
 | VoIP | Asterisk, SIP extensions and trunk concepts |
 | Operations | Monitoring, log review and documented troubleshooting |
 
-## Architecture
+## Reference architecture
 
-The sanitized example separates management, servers, clients and experiments into different VLANs. Inter-segment access is deliberate and reviewed; lab services are not exposed to the internet by default. See [`docs/lab-overview.md`](docs/lab-overview.md).
+The sanitized reference example separates management, servers, clients and experiments into different VLANs. Inter-segment access is deliberate and reviewed; lab services are not exposed to the internet by default. This is a documentation model, not a claim that every component or protocol named in the notes is currently deployed. See [`docs/lab-overview.md`](docs/lab-overview.md) for the topology, evidence status, design decisions and verification checks for each area.
 
 ## Repository structure
 
-- [`docs/lab-overview.md`](docs/lab-overview.md) — design principles and example topology
+- [`docs/lab-overview.md`](docs/lab-overview.md) — enterprise-style reference architecture, evidence status and verification checks
 - [`docs/troubleshooting.md`](docs/troubleshooting.md) — link, route, DNS, service, packet and MTU checks
 - [`mikrotik/`](mikrotik/) — sanitized RouterOS patterns
 - [`linux/`](linux/) — administration commands and checklists
@@ -54,7 +54,7 @@ It prints host, disk, memory, listening-service and failed-unit information. Rev
 
 ## Status and roadmap
 
-Ongoing since April 2026. Future notes should be added only after the experiment has been completed and verified in the lab, with purpose, steps, verification and rollback recorded.
+Ongoing since April 2026. Future notes should be added only after the experiment has been completed and verified in the lab, with purpose, steps, verification and rollback recorded. Planned or reference-only designs must stay labelled as such until there is evidence from a completed lab exercise.
 
 ## Links
 
